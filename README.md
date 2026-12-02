@@ -9,7 +9,7 @@ X.I defines an Integer B defines a boolean .T defines a string .S sets a value e
 
 D.E executes .C crashes X clears a variable eg. D.X(Xi)
 
-L.I is If.Lis Elif E is Else eg. L.I(Xi=5)
+L.I is If .Lis Elif E is Else eg. L.I(Xi=5)
 
 C.0 outputs I fetches input C clears eg. C.O("Hello World!")
 
