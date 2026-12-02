@@ -2,7 +2,7 @@ This is for my new programming language: JustWrite.
 
 "Simple, so you can JustWrite."
 
-Feel free to write a program and I will take a look at it.
+Feel free to write a program with this and give feedback.
 So far, this is everything I have.
 ---
 X.I defines an Integer B defines a boolean .T defines a string .S sets a value eg. X.S(X1,5)
