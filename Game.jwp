@@ -1,0 +1,9 @@
+C.O("This is a game")
+T.S(.5)
+C.O(".")
+T.S(.5)
+C.O(".")
+T.S(.5)
+C.O(".")
+T.S(2)
+C.O("Okay, fine. I haven't uploaded tha game yet, so this is a placeholder.
