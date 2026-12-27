@@ -15,7 +15,7 @@ C.0 outputs I fetches input C clears eg. C.O("Hello World!")
 
 G.I .B .T generates variables eg. G.T(Xt,10,AN)
 
-T.T .D .W time date and wait eg. C.O(T.D)
+T.T .D .E .S time date epoch and sleep eg. C.O(T.D)
 
 AND OR NOT + - = != are operators 
 eg. L.I(Xr = "this" OR "that")
